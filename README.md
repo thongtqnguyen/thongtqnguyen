@@ -89,7 +89,7 @@ Full list: <https://thongtqnguyen.github.io/publications.html>
 
 ## 📣 Outreach
 - **Fysikshow**, Stockholm University (2025&ndash;now): physics experiments for high-school students.
-- **Scientifika** 2026, Stockholm University and Nordita.
+- **Scientifika** 2026, Stockholm University and Nordita: talk [&ldquo;The Hitchhiker&rsquo;s Guide to Dark Matter&rdquo;](https://scientifika.se/talk/2026/03/27/Nguyen/).
 
 ---
 
